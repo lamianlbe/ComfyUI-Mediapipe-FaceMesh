@@ -32,7 +32,7 @@ import mediapipe as mp
 from mediapipe.tasks import python as mp_tasks
 from mediapipe.tasks.python import vision as mp_vision
 
-from _mp_paths import get_mp_models_dir
+from ._mp_paths import get_mp_models_dir
 
 
 # ---------------------------------------------------------------------------

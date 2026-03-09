@@ -2,7 +2,7 @@ import numpy as np
 import torch
 from PIL import Image, ImageDraw
 
-from _mp_paths import get_mp_models_dir
+from ._mp_paths import get_mp_models_dir
 
 _MP_MODELS_DIR = get_mp_models_dir()
 _fa_backend = None  # cached after first use
