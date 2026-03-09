@@ -2,6 +2,9 @@ import numpy as np
 import torch
 from PIL import Image, ImageDraw
 
+from _mp_paths import get_mp_models_dir
+
+_MP_MODELS_DIR = get_mp_models_dir()
 _backend = None  # cached after first use
 
 
@@ -25,7 +28,7 @@ class _FaceMeshBackend:
         print(f"[FaceMesh] Loading buffalo_l — providers={providers}, "
               f"ctx_id={ctx_id}, det_size={det_size} …")
 
-        self._app = FaceAnalysis(name="buffalo_l", providers=providers)
+        self._app = FaceAnalysis(name="buffalo_l", root=_MP_MODELS_DIR, providers=providers)
         self._app.prepare(ctx_id=ctx_id, det_size=det_size, det_thresh=0.3)
         print(f"[FaceMesh] Models loaded: {list(self._app.models.keys())}")
 

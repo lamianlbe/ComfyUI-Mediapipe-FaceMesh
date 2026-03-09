@@ -25,13 +25,14 @@ import cv2
 import torch
 import urllib.request
 import os
-import tempfile
 from dataclasses import dataclass, field
 from typing import Optional
 
 import mediapipe as mp
 from mediapipe.tasks import python as mp_tasks
 from mediapipe.tasks.python import vision as mp_vision
+
+from _mp_paths import get_mp_models_dir
 
 
 # ---------------------------------------------------------------------------
@@ -42,7 +43,7 @@ _MODEL_URL = (
     "https://storage.googleapis.com/mediapipe-models/"
     "face_landmarker/face_landmarker/float16/1/face_landmarker.task"
 )
-_MODEL_PATH = os.path.join(tempfile.gettempdir(), "face_landmarker_v2.task")
+_MODEL_PATH = os.path.join(get_mp_models_dir(), "face_landmarker_v2.task")
 
 
 def _ensure_model():
