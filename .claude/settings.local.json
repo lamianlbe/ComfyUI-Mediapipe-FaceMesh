@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:pypi.org)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:py-feat.org)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:schynslab.github.io)"
+    ]
+  }
+}
